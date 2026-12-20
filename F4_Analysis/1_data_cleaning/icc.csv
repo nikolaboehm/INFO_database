@@ -1,0 +1,16 @@
+"","study","dimension","n_stim","n_part","stim_ICC1","stim_ICCk","part_ICC1","part_ICCk"
+"1","Study1","pos_valence_rat.response",408,77,0.49,0.99,0.14,0.98
+"2","Study1","neg_valence_rat.response",408,77,0.39,0.98,0.24,0.99
+"3","Study1","valence.response",408,77,0.58,0.99,0.04,0.95
+"4","Study1","arousal.response",408,77,0.29,0.97,0.07,0.97
+"5","Study1","familiarity.response",408,77,0.62,0.99,0.05,0.96
+"6","Study2","pos_valence_rat.response",234,51,0.5,0.98,0.12,0.97
+"7","Study2","neg_valence_rat.response",234,51,0.49,0.98,0.12,0.97
+"8","Study2","valence.response",234,51,0.61,0.99,0.03,0.89
+"9","Study2","arousal.response",234,51,0.33,0.96,0.17,0.98
+"10","Study2","familiarity.response",234,51,0.28,0.95,0.23,0.98
+"11","Study3","pos_valence_rat.response",231,39,0.36,0.96,0.19,0.98
+"12","Study3","neg_valence_rat.response",231,39,0.39,0.96,0.17,0.98
+"13","Study3","valence.response",231,39,0.49,0.97,0.1,0.96
+"14","Study3","arousal.response",231,39,0.25,0.93,0.16,0.98
+"15","Study3","familiarity.response",231,39,0.36,0.95,0.24,0.99
